@@ -16,7 +16,7 @@ services:
       # OpenID & SAML config
       - "./data/secret/auth.config:/etc/oz_worker/auth.config"
       # Custom images used on the login page
-      - "./data/images/esci_sygnet_white_rgb.png:/var/www/html/oz_worker/custom/esci_sygnet_white_rgb.png"
+      - "./data/images/plg-logo.svg:/var/www/html/oz_worker/custom/plg-logo.svg"
     ports:
       - "53:53"
       - "53:53/udp"
